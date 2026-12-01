@@ -17,6 +17,7 @@
 <meta name="twitter:image" content="https://thebeyondit.com/og-image.png">
 <link rel="canonical" href="https://thebeyondit.com/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230f2a4a'/%3E%3Ctext x='32' y='46' font-family='Arial' font-weight='700' font-size='40' text-anchor='middle' fill='white'%3EB%3C/text%3E%3Crect x='14' y='52' width='36' height='4' fill='%2316a34a'/%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What does it cost?", "acceptedAnswer": {"@type": "Answer", "text": "Every project starts with a free 30-minute discovery call. After that we send a fixed-price proposal, so you know the cost before any work begins."}}, {"@type": "Question", "name": "How long does a project take?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on scope. We give you a timeline in the proposal, after we understand what you need."}}, {"@type": "Question", "name": "Do you work with small businesses?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. We focus on growing businesses in the US and Canada that want to save time, cut costs and automate with AI."}}, {"@type": "Question", "name": "What kinds of work do you do?", "acceptedAnswer": {"@type": "Answer", "text": "AI agents and chatbots, workflow automation, custom software, data and analytics, and digital consulting such as fractional CTO guidance."}}, {"@type": "Question", "name": "Will we own what you build?", "acceptedAnswer": {"@type": "Answer", "text": "We agree on ownership and handover in the proposal, so there are no surprises after launch."}}]}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"Beyond IT & Logistics Solutions LLC","url":"https://thebeyondit.com/","email":"info@thebeyondit.com","image":"https://thebeyondit.com/og-image.png","description":"AI automation, workflow automation, custom software and data engineering for growing businesses.","address":{"@type":"PostalAddress","addressLocality":"Conroe","addressRegion":"TX","addressCountry":"US"},"areaServed":["US","CA"],"sameAs":["https://www.linkedin.com/company/beyond-it-logistics-solutions/"]}</script>
 <script>document.documentElement.className='js'</script>
 <style>
@@ -85,6 +86,7 @@ form{display:grid;gap:14px;max-width:560px}
 input,textarea,select{width:100%;padding:12px 14px;border:1px solid #cdd6e4;border-radius:10px;font:inherit;transition:border-color .2s,box-shadow .2s}
 input:focus,textarea:focus{outline:0;border-color:var(--green);box-shadow:0 0 0 3px rgba(22,163,74,.2)}
 textarea{min-height:120px}label{font-weight:600;font-size:14px;display:grid;gap:6px}
+.faq{max-width:780px;display:grid;gap:12px}.faq details{background:#fff;border:1px solid #e5eaf2;border-radius:12px;padding:16px 20px;transition:border-color .2s}.faq details[open]{border-color:var(--green)}.faq summary{cursor:pointer;font-weight:700;color:var(--navy)}.faq p{margin:10px 0 0;color:var(--mut)}#fs{font-weight:600;min-height:22px}
 .contact-grid{display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
 footer{background:var(--navy);color:#b9c8dd;padding:32px 0;font-size:14px}footer a{color:#fff}
 .js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.js .rv.in{opacity:1;transform:none}
@@ -174,6 +176,8 @@ footer{background:var(--navy);color:#b9c8dd;padding:32px 0;font-size:14px}footer
 <p class="sub rv" style="margin:28px 0 0">Past roles include REI Systems, MVP Healthcare and Navient. Hands-on with Microsoft Fabric, Databricks, Azure Synapse, Azure Data Factory, SQL and Power BI.</p>
 </div></section>
 
+<section id="faq"><div class="wrap"><h2 class="rv">Frequently asked questions</h2><div class="faq rv"><details><summary>What does it cost?</summary><p>Every project starts with a free 30-minute discovery call. After that we send a fixed-price proposal, so you know the cost before any work begins.</p></details><details><summary>How long does a project take?</summary><p>It depends on scope. We give you a timeline in the proposal, after we understand what you need.</p></details><details><summary>Do you work with small businesses?</summary><p>Yes. We focus on growing businesses in the US and Canada that want to save time, cut costs and automate with AI.</p></details><details><summary>What kinds of work do you do?</summary><p>AI agents and chatbots, workflow automation, custom software, data and analytics, and digital consulting such as fractional CTO guidance.</p></details><details><summary>Will we own what you build?</summary><p>We agree on ownership and handover in the proposal, so there are no surprises after launch.</p></details></div></div></section>
+
 <div class="cta"><div class="wrap rv"><h2>Ready to save time and cut costs?</h2><p>Book a free 30-minute discovery call. We will map where automation can pay for itself in your business.</p><a class="btn" href="#contact">Book your free call</a></div></div>
 
 <section id="contact" class="alt"><div class="wrap contact-grid">
@@ -184,16 +188,20 @@ footer{background:var(--navy);color:#b9c8dd;padding:32px 0;font-size:14px}footer
 <label>Email<input type="email" name="email" required></label>
 <label>Company<input name="company"></label>
 <label>What do you need help with?<textarea name="msg" required></textarea></label>
-<button class="btn" type="submit">Send message</button>
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"><button class="btn" type="submit" id="fb">Send message</button><p id="fs" role="status"></p>
 </form></div></section>
 </main>
 
 <footer><div class="wrap">&copy; <span id="y"></span> Beyond IT &amp; Logistics Solutions LLC &middot; Conroe, Texas &middot; <a href="mailto:info@thebeyondit.com">info@thebeyondit.com</a> &middot; <a href="https://www.linkedin.com/company/beyond-it-logistics-solutions/" rel="noopener">Follow us on LinkedIn</a></div></footer>
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
-function go(e){e.preventDefault();var d=new FormData(e.target);
-var b='Name: '+d.get('name')+'\nEmail: '+d.get('email')+'\nCompany: '+d.get('company')+'\n\n'+d.get('msg');
-location.href='mailto:info@thebeyondit.com?subject='+encodeURIComponent('Website inquiry from '+d.get('name'))+'&body='+encodeURIComponent(b);return false}
+function go(e){e.preventDefault();var f=e.target,b=document.getElementById('fb'),m=document.getElementById('fs'),d=new FormData(f);
+d.append('_subject','Website inquiry from '+d.get('name'));d.append('_captcha','false');d.append('_template','table');
+b.disabled=true;b.textContent='Sending...';m.textContent='';
+fetch('https://formsubmit.co/ajax/info@thebeyondit.com',{method:'POST',headers:{'Accept':'application/json'},body:d})
+.then(function(r){return r.json()}).then(function(j){if(j.success===true||j.success==='true'){f.reset();m.style.color='#16a34a';m.textContent='Thank you. We received your message and will reply within one business day.';b.textContent='Sent'}else{throw 0}})
+.catch(function(){m.style.color='#b91c1c';m.innerHTML='Sorry, that did not send. Please email <a href="mailto:info@thebeyondit.com">info@thebeyondit.com</a>.';b.disabled=false;b.textContent='Send message'});
+return false}
 (function(){var els=document.querySelectorAll('.rv');
 if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
 var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:.12});
