@@ -73,6 +73,9 @@ h2{font-size:32px;margin:0 0 8px;color:var(--navy);letter-spacing:-.3px}.sub{col
 .card h3{margin:0 0 8px;font-size:18px;color:var(--navy)}.card p{margin:0;color:var(--mut);font-size:15px}
 .steps{counter-reset:s}.steps .card{position:relative;padding-top:52px}
 .steps .card:before{counter-increment:s;content:counter(s);position:absolute;top:16px;left:22px;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-weight:700;text-align:center;line-height:30px}
+.case{padding:30px}.case h3{font-size:22px;margin:10px 0 18px}
+.tag{display:inline-block;background:rgba(22,163,74,.12);color:var(--green);font-weight:700;font-size:12px;letter-spacing:.8px;text-transform:uppercase;padding:4px 12px;border-radius:99px}
+.case-grid{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.case-grid b{color:var(--navy);display:block;margin-bottom:4px}
 .stats{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
 .stat{text-align:center;padding:24px 16px}.stat b{display:block;font-size:34px;line-height:1.1;color:var(--green);margin-bottom:6px}.stat span{color:var(--mut);font-size:14px}
 .cta{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;text-align:center;padding:64px 0}
@@ -143,6 +146,19 @@ footer{background:var(--navy);color:#b9c8dd;padding:32px 0;font-size:14px}footer
 <section id="about"><div class="wrap">
 <h2 class="rv">About Beyond IT &amp; Logistics Solutions</h2>
 <p class="sub rv">We are a Texas-based technology partner combining AI automation with senior data and software engineering experience. We work with small and mid-size businesses that want real results from technology without hiring a full in-house team.</p>
+</div></section>
+
+<section id="work"><div class="wrap">
+<h2 class="rv">Recent work</h2><p class="sub rv">A look at how we help teams modernize their data systems.</p>
+<div class="card rv case">
+<span class="tag">Data engineering</span>
+<h3>Interwell: SQL Server optimization and Databricks migration</h3>
+<div class="case-grid">
+<div><b>The need</b><p>An on-premises SQL Server environment that needed to perform better and a plan to move the data platform to the cloud.</p></div>
+<div><b>What we did</b><p>Optimized the on-premises SQL Server environment and started the migration to Databricks.</p></div>
+<div><b>Where it leads</b><p>A modern Databricks lakehouse foundation for analytics and reporting.</p></div>
+</div>
+</div>
 </div></section>
 
 <section id="experience" class="alt"><div class="wrap">
