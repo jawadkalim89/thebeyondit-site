@@ -73,6 +73,8 @@ h2{font-size:32px;margin:0 0 8px;color:var(--navy);letter-spacing:-.3px}.sub{col
 .card h3{margin:0 0 8px;font-size:18px;color:var(--navy)}.card p{margin:0;color:var(--mut);font-size:15px}
 .steps{counter-reset:s}.steps .card{position:relative;padding-top:52px}
 .steps .card:before{counter-increment:s;content:counter(s);position:absolute;top:16px;left:22px;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-weight:700;text-align:center;line-height:30px}
+.stats{grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.stat{text-align:center;padding:24px 16px}.stat b{display:block;font-size:34px;line-height:1.1;color:var(--green);margin-bottom:6px}.stat span{color:var(--mut);font-size:14px}
 .cta{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;text-align:center;padding:64px 0}
 .cta h2{color:#fff}.cta p{color:#cfe0f5;margin:0 auto 24px;max-width:560px;font-size:18px}
 form{display:grid;gap:14px;max-width:560px}
@@ -141,6 +143,18 @@ footer{background:var(--navy);color:#b9c8dd;padding:32px 0;font-size:14px}footer
 <section id="about"><div class="wrap">
 <h2 class="rv">About Beyond IT &amp; Logistics Solutions</h2>
 <p class="sub rv">We are a Texas-based technology partner combining AI automation with senior data and software engineering experience. We work with small and mid-size businesses that want real results from technology without hiring a full in-house team.</p>
+</div></section>
+
+<section id="experience" class="alt"><div class="wrap">
+<h2 class="rv">Experience you can rely on</h2><p class="sub rv">Beyond IT is led by a senior data and cloud engineer who has built and delivered systems for healthcare, public-sector technology and financial-services organizations.</p>
+<div class="grid stats">
+<div class="card rv stat"><b>11+</b><span>Years in data and cloud engineering</span></div>
+<div class="card rv stat"><b>30+</b><span>Engineers led on a single program</span></div>
+<div class="card rv stat"><b>Azure</b><span>Multiple Microsoft certifications</span></div>
+<div class="card rv stat"><b>PMP</b><span>Certified project manager</span></div>
+<div class="card rv stat"><b>M.S.</b><span>Computer Science</span></div>
+</div>
+<p class="sub rv" style="margin:28px 0 0">Background includes work with REI Systems, MVP Healthcare and Navient. Hands-on with Microsoft Fabric, Databricks, Azure Synapse, Azure Data Factory, SQL and Power BI.</p>
 </div></section>
 
 <div class="cta"><div class="wrap rv"><h2>Ready to save time and cut costs?</h2><p>Book a free 30-minute discovery call. We will map where automation can pay for itself in your business.</p><a class="btn" href="#contact">Book your free call</a></div></div>
