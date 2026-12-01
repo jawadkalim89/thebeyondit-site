@@ -106,7 +106,7 @@ footer{background:var(--navy);color:#b9c8dd;padding:32px 0;font-size:14px}footer
 </head>
 <body>
 <header><div class="wrap"><a class="logo" href="#top"><b>B</b>Beyond <span>IT</span></a>
-<nav><a href="#services">Services</a><a href="#process">Process</a><a href="#about">About</a><a class="btn" href="#contact" style="margin-left:22px;padding:9px 18px;font-size:14px;box-shadow:none">Free discovery call</a></nav></div></header>
+<nav><a href="#services">Services</a><a href="#industries">Industries</a><a href="#process">Process</a><a href="#about">About</a><a href="#faq">FAQ</a><a class="btn" href="#contact" style="margin-left:22px;padding:9px 18px;font-size:14px;box-shadow:none">Free discovery call</a></nav></div></header>
 
 <main id="top">
 <div class="hero"><div class="orb o1"></div><div class="orb o2"></div><div class="wrap">
@@ -183,6 +183,7 @@ footer{background:var(--navy);color:#b9c8dd;padding:32px 0;font-size:14px}footer
 
 <div class="cta"><div class="wrap rv"><h2>Ready to save time and cut costs?</h2><p>Book a free 30-minute discovery call. We will map where automation can pay for itself in your business.</p><a class="btn" href="#contact">Book your free call</a></div></div>
 
+<section id="industries" class="alt"><div class="wrap"><h2 class="rv">Industries we serve</h2><p class="sub rv">Every business has repetitive work that technology can remove. These are the areas we see most often.</p><div class="grid"><a class="card rv" href="/healthcare.html" style="text-decoration:none"><h3>Healthcare</h3><p>Online booking, reminders, intake and reporting for clinics and dental practices</p></a><a class="card rv" href="/legal.html" style="text-decoration:none"><h3>Legal</h3><p>Client intake, document automation and case-status updates for small law firms and professional practices</p></a><a class="card rv" href="/real-estate.html" style="text-decoration:none"><h3>Real Estate</h3><p>Tenant requests, maintenance tracking and owner reporting for property management companies</p></a><a class="card rv" href="/construction.html" style="text-decoration:none"><h3>Construction</h3><p>Lead capture, estimate intake and project updates for builders, remodelers and trades</p></a><a class="card rv" href="/logistics.html" style="text-decoration:none"><h3>Logistics</h3><p>Status updates, quote intake and paperwork automation for carriers, brokers and freight companies</p></a></div></div></section>
 <section id="contact" class="alt"><div class="wrap contact-grid">
 <div class="rv"><h2>Let's talk</h2><p class="sub">Tell us what you're working on. We reply within one business day.</p>
 <p><strong>Email:</strong> <a href="mailto:info@thebeyondit.com">info@thebeyondit.com</a><br><strong>Location:</strong> Conroe, Texas, serving businesses across the US and Canada</p></div>
@@ -190,12 +191,13 @@ footer{background:var(--navy);color:#b9c8dd;padding:32px 0;font-size:14px}footer
 <label>Name<input name="name" required></label>
 <label>Email<input type="email" name="email" required></label>
 <label>Company<input name="company"></label>
+<label>Phone (optional)<input name="phone" type="tel"></label>
 <label>What do you need help with?<textarea name="msg" required></textarea></label>
-<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"><button class="btn" type="submit" id="fb">Send message</button><p id="fs" role="status"></p>
+<input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off"><p style="font-size:13px;color:var(--mut);margin:0">By sending, you agree we may contact you about your inquiry. See our <a href="/privacy.html">Privacy Policy</a>.</p><button class="btn" type="submit" id="fb">Send message</button><p id="fs" role="status"></p>
 </form></div></section>
 </main>
 
-<footer><div class="wrap">&copy; <span id="y"></span> Beyond IT &amp; Logistics Solutions LLC &middot; Conroe, Texas &middot; <a href="mailto:info@thebeyondit.com">info@thebeyondit.com</a> &middot; <a href="https://www.linkedin.com/company/beyond-it-logistics-solutions/" rel="noopener">Follow us on LinkedIn</a></div></footer>
+<footer><div class="wrap">&copy; <span id="y"></span> Beyond IT &amp; Logistics Solutions LLC &middot; Conroe, Texas &middot; <a href="mailto:info@thebeyondit.com">info@thebeyondit.com</a> &middot; <a href="/privacy.html">Privacy</a> &middot; <a href="/terms.html">Terms</a> &middot; <a href="https://www.linkedin.com/company/beyond-it-logistics-solutions/" rel="noopener">Follow us on LinkedIn</a></div></footer>
 <script>
 document.getElementById('y').textContent=new Date().getFullYear();
 function go(e){e.preventDefault();var f=e.target,b=document.getElementById('fb'),m=document.getElementById('fs'),d=new FormData(f);

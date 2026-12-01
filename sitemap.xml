@@ -1,4 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://thebeyondit.com/</loc><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://thebeyondit.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://thebeyondit.com/privacy.html</loc><priority>0.7</priority></url>
+  <url><loc>https://thebeyondit.com/terms.html</loc><priority>0.7</priority></url>
+  <url><loc>https://thebeyondit.com/healthcare.html</loc><priority>0.7</priority></url>
+  <url><loc>https://thebeyondit.com/legal.html</loc><priority>0.7</priority></url>
+  <url><loc>https://thebeyondit.com/real-estate.html</loc><priority>0.7</priority></url>
+  <url><loc>https://thebeyondit.com/construction.html</loc><priority>0.7</priority></url>
+  <url><loc>https://thebeyondit.com/logistics.html</loc><priority>0.7</priority></url>
 </urlset>
