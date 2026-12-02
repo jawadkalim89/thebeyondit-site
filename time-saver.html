@@ -1,115 +1,29 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free 5-Minute Time-Saver Calculator | Beyond IT &amp; Logistics Solutions</title>
-<meta name="description" content="Find out how many hours and dollars a repetitive task is costing your business each year. Free 5-minute calculator from Beyond IT &amp; Logistics Solutions, Conroe, Texas.">
-<meta property="og:title" content="Free 5-Minute Time-Saver Calculator">
-<meta property="og:description" content="How many hours a year does one repetitive task cost you? Find out in 30 seconds.">
-<meta property="og:image" content="https://thebeyondit.com/og-image.png">
-<style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f1f5f9;color:#0f172a}
-header{background:#0f2a4a;color:#fff;padding:14px 18px;display:flex;align-items:center;gap:12px}
-header img{height:34px}
-header a{color:#fff;text-decoration:none;font-weight:700}
-main{max-width:680px;margin:0 auto;padding:28px 16px 60px}
-h1{font-size:28px;line-height:1.2;margin:0 0 8px;color:#0f2a4a}
-.sub{color:#475569;margin:0 0 22px}
-.card{background:#fff;border-radius:14px;padding:22px;box-shadow:0 1px 4px rgba(15,42,74,.12);margin-bottom:18px}
-label{display:block;font-weight:600;margin:14px 0 6px}
-input,select,textarea{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;font-family:inherit}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-@media(max-width:520px){.row{grid-template-columns:1fr}}
-button{background:#16a34a;color:#fff;border:0;border-radius:8px;padding:14px 18px;font-size:16px;font-weight:700;cursor:pointer;width:100%;margin-top:16px}
-button:hover{background:#15803d}
-.result{display:none;background:#0f2a4a;color:#fff;border-radius:14px;padding:22px;margin-bottom:18px}
-.big{font-size:34px;font-weight:800;color:#4ade80}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:12px 0}
-.stats div{background:#183a62;border-radius:10px;padding:14px}
-.small{font-size:13px;color:#94a3b8;margin-top:10px}
-.tip{background:#183a62;border-radius:10px;padding:14px;margin-top:12px;font-size:15px}
-#msg{margin-top:10px;font-size:15px}
-footer{text-align:center;color:#64748b;font-size:13px;padding:10px 16px 30px}
-</style>
-</head>
-<body>
-<header><a href="https://thebeyondit.com/">Beyond IT &amp; Logistics Solutions</a></header>
-<main>
-<h1>How much is one repetitive task costing you?</h1>
-<p class="sub">Free, takes 30 seconds, no sign-up needed to see your number. Think of the task you or your team repeats most: copying data between spreadsheets, retyping form entries, sending the same follow-up emails, building weekly reports.</p>
-
-<div class="card">
-<label for="task">What is the task? (optional)</label>
-<input id="task" placeholder="e.g. copying form entries into a spreadsheet">
-<div class="row">
-<div><label for="times">How many times per week?</label><input id="times" type="number" min="1" value="20"></div>
-<div><label for="mins">Minutes each time?</label><input id="mins" type="number" min="1" value="10"></div>
-</div>
-<div class="row">
-<div><label for="people">People doing it</label><input id="people" type="number" min="1" value="1"></div>
-<div><label for="rate">Value of their time ($/hour)</label><input id="rate" type="number" min="1" value="30"></div>
-</div>
-<button id="go" type="button">Show me the cost</button>
-</div>
-
-<div class="result" id="result">
-<div>That task takes about</div>
-<div class="big" id="hrs"></div>
-<div class="stats">
-<div><div class="small" style="margin:0">Per month</div><strong id="mhrs"></strong></div>
-<div><div class="small" style="margin:0">Time value per year</div><strong id="cost"></strong></div>
-</div>
-<div class="tip" id="tip"></div>
-<div class="small">This is a rough estimate from your own numbers. Many repetitive tasks can be automated with tools like Excel macros, Power Automate or short Python scripts, but how much you save depends on the task. We'll tell you honestly after a quick look.</div>
-</div>
-
-<div class="card" id="lead" style="display:none">
-<h2 style="margin:0 0 6px;color:#0f2a4a;font-size:21px">Want a free 5-minute opinion on this task?</h2>
-<p class="sub" style="margin:0 0 4px">Send it over and we'll reply within one business day with whether it can be automated, what it would take, and no obligation. Your details are only used to reply to you.</p>
-<form id="f">
-<label for="name">Your name</label><input id="name" name="name" required>
-<label for="email">Email</label><input id="email" name="email" type="email" required>
-<label for="co">Business (optional)</label><input id="co" name="company">
-<input name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-<button type="submit">Send it to Beyond IT</button>
-<div id="msg"></div>
-</form>
-</div>
-</main>
-<footer>Beyond IT &amp; Logistics Solutions LLC · Conroe, Texas · info@thebeyondit.com · <a href="https://thebeyondit.com/privacy-policy">Privacy</a></footer>
-<script>
-(function(){
-var last={};var AUTO="Thanks for trying the Time-Saver Calculator! Jawad at Beyond IT & Logistics Solutions (Conroe, TX) will look at your task and reply within one business day with an honest answer on whether it can be automated and what it would take. No obligation. Meanwhile, here are two quick things: 1) see our work at https://thebeyondit.com/case-studies  2) try our other free tool, the Missed-Call Cost Calculator: https://thebeyondit.com/missed-calls.html . Questions? Reply to info@thebeyondit.com. Beyond IT & Logistics Solutions LLC, Conroe, Texas. If you would rather not hear from us, just reply STOP.";
-function n(id){return Math.max(0,parseFloat(document.getElementById(id).value)||0)}
-function fmt(x){return Math.round(x).toLocaleString('en-US')}
-document.getElementById('go').addEventListener('click',function(){
-  var t=n('times'),m=n('mins'),p=Math.max(1,n('people')),r=n('rate');
-  var yh=t*m/60*p*52, mh=yh/12, c=yh*r;
-  last={task:document.getElementById('task').value,times:t,mins:m,people:p,rate:r,hours_year:Math.round(yh),value_year:Math.round(c)};
-  document.getElementById('hrs').textContent=fmt(yh)+' hours a year';
-  document.getElementById('mhrs').textContent=fmt(mh)+' hours';
-  document.getElementById('cost').textContent='$'+fmt(c);
-  var weeks=(yh/40).toFixed(1);
-  document.getElementById('tip').textContent='That is about '+weeks+' full 40-hour work weeks spent on one task. Even cutting it in half would give that time back to selling, serving customers or going home on time.';
-  document.getElementById('result').style.display='block';
-  document.getElementById('lead').style.display='block';
-  document.getElementById('result').scrollIntoView({behavior:'smooth'});
-});
-document.getElementById('f').addEventListener('submit',function(e){
-  e.preventDefault();
-  var f=e.target,msg=document.getElementById('msg');
-  if(f._honey&&f._honey.value)return;
-  msg.textContent='Sending...';
-  var body={name:f.name.value,email:f.email.value,company:f.company.value,
-    _subject:'Website inquiry from '+f.name.value+' (Time-Saver Calculator)',_autoresponse:AUTO,
-    message:'Task: '+(last.task||'(not given)')+' | '+last.times+' times/week x '+last.mins+' min x '+last.people+' people at $'+last.rate+'/hr = '+last.hours_year+' hours/year, about $'+last.value_year+'/year. Source: free Time-Saver Calculator.'};
-  fetch('https://formsubmit.co/ajax/info@thebeyondit.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body)})
-  .then(function(r){return r.json()}).then(function(){msg.textContent='Thanks! We will reply from info@thebeyondit.com within one business day.';f.reset()})
-  .catch(function(){msg.textContent='Something went wrong. Please email info@thebeyondit.com.'});
-});
-})();
-</script>
-</body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Free 5-Minute Time-Saver Calculator | Beyond IT &amp; Logistics Solutions</title><meta name="description" content="How many hours and dollars does one repetitive task cost your business each year? Free tap-only calculator from Beyond IT, Conroe, Texas."><meta property="og:title" content="Free 5-Minute Time-Saver Calculator"><meta property="og:description" content="How many hours and dollars does one repetitive task cost your business each year? Free tap-only calculator from Beyond IT, Conroe, Texas."><meta property="og:image" content="https://thebeyondit.com/share-card.png"><style>*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:#0f294c;color:#fff}
+header{background:#0a1d38;padding:12px 16px}header a{color:#4ade80;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.03em}
+.w{max-width:640px;margin:0 auto;padding:18px 16px 40px}h1{font-size:28px;line-height:1.15;margin:6px 0}p.s{color:#c8d6e8;margin:0 0 16px;font-size:16px}
+.card{background:#183a66;border-radius:16px;padding:16px;margin:12px 0}.q{font-weight:700;font-size:17px;margin-bottom:10px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+button.c,a.btn{font:inherit;border:2px solid #2a5a94;background:#0f294c;color:#fff;border-radius:12px;padding:12px 16px;min-height:48px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button.c.on{background:#16a34a;border-color:#16a34a;font-weight:700}
+button.c.go{width:100%;background:#16a34a;border-color:#16a34a;font-weight:700;font-size:18px;margin-top:8px}
+.big{font-size:38px;font-weight:800;color:#4ade80;margin:4px 0}.cta a.btn{width:100%;margin:6px 0;background:#16a34a;border-color:#16a34a;font-weight:700}
+.cta a.alt{background:#0f294c;border-color:#4ade80}.note{color:#9db4d2;font-size:13px;margin-top:10px}ul{padding-left:20px;margin:8px 0}li{margin:6px 0}.hide{display:none}
+details summary{cursor:pointer;font-weight:700;padding:6px 0}input{width:100%;padding:12px;border-radius:10px;border:1px solid #2a5a94;background:#0f294c;color:#fff;font-size:16px;margin:6px 0}
+footer{text-align:center;color:#9db4d2;font-size:13px;padding:10px 16px 30px}footer a{color:#9db4d2}</style></head><body><header><a href="https://thebeyondit.com/">BEYOND IT &amp; LOGISTICS SOLUTIONS</a> &nbsp;·&nbsp; <a href="/free-tools.html" style="font-weight:400">All free tools</a></header><div class="w"><h1>Free 5-Minute Time-Saver Calculator</h1><p class="s">How much is one repetitive task costing you? Tap an answer in each box. No typing, no sign-up.</p><div class="card"><div class="q">How many times per week is the task done?</div><div class="row"><button class="c" data-g="t" data-v="5" onclick="pick('t',this)">5</button><button class="c" data-g="t" data-v="10" onclick="pick('t',this)">10</button><button class="c" data-g="t" data-v="20" onclick="pick('t',this)">20</button><button class="c" data-g="t" data-v="50" onclick="pick('t',this)">50</button><button class="c" data-g="t" data-v="100" onclick="pick('t',this)">100+</button></div></div><div class="card"><div class="q">Minutes each time</div><div class="row"><button class="c" data-g="m" data-v="2" onclick="pick('m',this)">2</button><button class="c" data-g="m" data-v="5" onclick="pick('m',this)">5</button><button class="c" data-g="m" data-v="10" onclick="pick('m',this)">10</button><button class="c" data-g="m" data-v="20" onclick="pick('m',this)">20</button><button class="c" data-g="m" data-v="30" onclick="pick('m',this)">30</button><button class="c" data-g="m" data-v="60" onclick="pick('m',this)">60</button></div></div><div class="card"><div class="q">People doing it</div><div class="row"><button class="c" data-g="p" data-v="1" onclick="pick('p',this)">1</button><button class="c" data-g="p" data-v="2" onclick="pick('p',this)">2</button><button class="c" data-g="p" data-v="3" onclick="pick('p',this)">3</button><button class="c" data-g="p" data-v="5" onclick="pick('p',this)">5</button><button class="c" data-g="p" data-v="10" onclick="pick('p',this)">10</button></div></div><div class="card"><div class="q">Value of their time</div><div class="row"><button class="c" data-g="r" data-v="20" onclick="pick('r',this)">$20/hr</button><button class="c" data-g="r" data-v="30" onclick="pick('r',this)">$30/hr</button><button class="c" data-g="r" data-v="50" onclick="pick('r',this)">$50/hr</button><button class="c" data-g="r" data-v="75" onclick="pick('r',this)">$75/hr</button><button class="c" data-g="r" data-v="100" onclick="pick('r',this)">$100/hr</button></div></div><button class="c go" onclick="calc()">Show me the cost</button><div id="res" class="card hide"></div><div class="card cta"><div class="q">Want help with this? Free 30-minute call, no obligation.</div>
+<a class="btn" id="mail" href="mailto:info@thebeyondit.com?subject=Free%20consultation">Email us</a>
+<a class="btn alt" href="tel:+19362779664">Call (936) 277-9664</a><a class="btn alt" href="sms:+19362779664">Text us</a>
+<a class="btn alt" href="https://wa.me/?text=Free%20tools%20for%20small%20business%20owners%20from%20Beyond%20IT%20%26%20Logistics%20Solutions%20%28Conroe%2C%20TX%29%3A%20https%3A//thebeyondit.com/free-tools.html">Share this tool on WhatsApp</a></div>
+<div class="card"><details><summary>Prefer we contact you? Leave your details (optional)</summary>
+<form id="f"><input name="name" placeholder="Your name"><input name="email" type="email" placeholder="Email" required><input name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<button class="c go" type="submit">Send to Beyond IT</button><div id="msg" class="note"></div></form></details></div></div><footer>Beyond IT &amp; Logistics Solutions LLC · Conroe, Texas · <a href="mailto:info@thebeyondit.com">info@thebeyondit.com</a> · <a href="/privacy-policy">Privacy</a></footer><script>var TOOL="Free 5-Minute Time-Saver Calculator",LAST='';
+function mail(sub,body){LAST=body;document.getElementById('mail').href='mailto:info@thebeyondit.com?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body)}
+function pick(g,b){document.querySelectorAll('[data-g="'+g+'"]').forEach(x=>x.classList.remove('on'));b.classList.add('on')}
+function gv(n){var b=document.querySelector('[data-g="'+n+'"].on');return b?parseFloat(b.dataset.v):null}
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var f=e.target,m=document.getElementById('msg');if(f._honey.value)return;m.textContent='Sending...';
+fetch('https://formsubmit.co/ajax/info@thebeyondit.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({name:f.name.value,email:f.email.value,_subject:'Website inquiry from '+(f.name.value||'visitor')+' ('+TOOL+')',message:'Source: '+TOOL+'. '+(LAST||'No result generated.')})})
+.then(r=>r.json()).then(()=>{m.textContent='Thanks! We will reply within one business day.';f.reset()}).catch(()=>{m.textContent='Something went wrong. Please email info@thebeyondit.com.'})});
+function calc(){var t=gv('t'),m=gv('m'),p=gv('p'),r=gv('r'),x=document.getElementById('res');x.classList.remove('hide');
+if([t,m,p,r].some(v=>v===null)){x.innerHTML='<div class="q">Tap one answer in every box above, then try again.</div>';return}
+var yh=t*m/60*p*52,f=n=>Math.round(n).toLocaleString('en-US');
+x.innerHTML='<div>That task takes about</div><div class="big">'+f(yh)+' hours a year</div><div>About '+f(yh/12)+' hours a month, worth about <b>$'+f(yh*r)+'</b> a year. That is roughly '+(yh/40).toFixed(1)+' full 40-hour work weeks.</div><div class="note">A rough estimate from your taps. Many repetitive tasks can be automated; how much you save depends on the task, and we will tell you honestly after a quick look.</div>';
+mail('Time-Saver result: '+f(yh)+' hours/year','I tapped '+t+' times/week, '+m+' min each, '+p+' people at $'+r+'/hr = '+f(yh)+' hours/year, about $'+f(yh*r)+'/year. Please call me about automating it.')}</script></body></html>

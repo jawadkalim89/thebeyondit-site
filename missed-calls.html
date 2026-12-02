@@ -1,109 +1,29 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Missed-Call Cost Calculator | Beyond IT &amp; Logistics Solutions</title>
-<meta name="description" content="How much business walks away when nobody answers the phone? Free 30-second calculator from Beyond IT &amp; Logistics Solutions, Conroe, Texas.">
-<meta property="og:title" content="Free Missed-Call Cost Calculator">
-<meta property="og:description" content="How much revenue do missed calls cost you each month? Find out in 30 seconds.">
-<meta property="og:image" content="https://thebeyondit.com/og-image.png">
-<style>
-*{box-sizing:border-box}
-body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#f1f5f9;color:#0f172a}
-header{background:#0f2a4a;color:#fff;padding:14px 18px;display:flex;align-items:center;gap:12px}
-header img{height:34px}
-header a{color:#fff;text-decoration:none;font-weight:700}
-main{max-width:680px;margin:0 auto;padding:28px 16px 60px}
-h1{font-size:28px;line-height:1.2;margin:0 0 8px;color:#0f2a4a}
-.sub{color:#475569;margin:0 0 22px}
-.card{background:#fff;border-radius:14px;padding:22px;box-shadow:0 1px 4px rgba(15,42,74,.12);margin-bottom:18px}
-label{display:block;font-weight:600;margin:14px 0 6px}
-input,select,textarea{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:8px;font-size:16px;font-family:inherit}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-@media(max-width:520px){.row{grid-template-columns:1fr}}
-button{background:#16a34a;color:#fff;border:0;border-radius:8px;padding:14px 18px;font-size:16px;font-weight:700;cursor:pointer;width:100%;margin-top:16px}
-button:hover{background:#15803d}
-.result{display:none;background:#0f2a4a;color:#fff;border-radius:14px;padding:22px;margin-bottom:18px}
-.big{font-size:34px;font-weight:800;color:#4ade80}
-.stats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:12px 0}
-.stats div{background:#183a62;border-radius:10px;padding:14px}
-.small{font-size:13px;color:#94a3b8;margin-top:10px}
-.tip{background:#183a62;border-radius:10px;padding:14px;margin-top:12px;font-size:15px}
-#msg{margin-top:10px;font-size:15px}
-footer{text-align:center;color:#64748b;font-size:13px;padding:10px 16px 30px}
-</style>
-</head>
-<body>
-<header><a href="https://thebeyondit.com/">Beyond IT &amp; Logistics Solutions</a></header>
-<main>
-<h1>How much are missed calls costing you?</h1>
-<p class="sub">A caller who reaches voicemail often calls the next business on the list. Enter your own numbers (free, 30 seconds, no sign-up) to see a rough monthly figure.</p>
-<div class="card">
-<div class="row">
-<div><label for="calls">New-customer calls per week</label><input id="calls" type="number" min="1" value="20"></div>
-<div><label for="miss">% you miss (busy, after hours)</label><input id="miss" type="number" min="0" max="100" value="25"></div>
-</div>
-<div class="row">
-<div><label for="close">% of answered calls that become a customer</label><input id="close" type="number" min="0" max="100" value="30"></div>
-<div><label for="val">Average value of a new customer ($)</label><input id="val" type="number" min="1" value="500"></div>
-</div>
-<button id="go" type="button">Show me the cost</button>
-</div>
-<div class="result" id="result">
-<div>Estimated revenue lost to missed calls</div>
-<div class="big" id="hrs"></div>
-<div class="stats">
-<div><div class="small" style="margin:0">Missed calls per month</div><strong id="mhrs"></strong></div>
-<div><div class="small" style="margin:0">Per year</div><strong id="cost"></strong></div>
-</div>
-<div class="tip" id="tip"></div>
-<div class="small">A rough estimate from your own numbers, not a promise. An AI phone assistant can answer missed calls, take the caller's details and answer common questions, but it will not catch every call or win every job. We will tell you honestly whether it fits your business.</div>
-</div>
-<div class="card" id="lead" style="display:none">
-<h2 style="margin:0 0 6px;color:#0f2a4a;font-size:21px">Want a free 5-minute look at how to catch these calls?</h2>
-<p class="sub" style="margin:0 0 4px">We'll reply within one business day with what it would take for your business and a short live demo if you'd like one. No obligation. Your details are only used to reply to you.</p>
-<form id="f">
-<label for="name">Your name</label><input id="name" name="name" required>
-<label for="email">Email</label><input id="email" name="email" type="email" required>
-<label for="co">Business (optional)</label><input id="co" name="company">
-<input name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-<button type="submit">Send it to Beyond IT</button>
-<div id="msg"></div>
-</form>
-</div>
-</main>
-<footer>Beyond IT &amp; Logistics Solutions LLC · Conroe, Texas · info@thebeyondit.com · <a href="https://thebeyondit.com/privacy-policy">Privacy</a></footer>
-<script>
-(function(){
-var last={};var AUTO="Thanks for trying the Missed-Call Cost Calculator! Jawad at Beyond IT & Logistics Solutions (Conroe, TX) will reply within one business day with an honest look at how your business could catch more calls, and a short live demo of an AI phone assistant if you would like one. No obligation. Meanwhile, see our work at https://thebeyondit.com/case-studies or try our other free tool, the Time-Saver Calculator: https://thebeyondit.com/time-saver.html . Questions? Reply to info@thebeyondit.com. Beyond IT & Logistics Solutions LLC, Conroe, Texas. If you would rather not hear from us, just reply STOP.";
-function n(id){return Math.max(0,parseFloat(document.getElementById(id).value)||0)}
-function fmt(x){return Math.round(x).toLocaleString('en-US')}
-document.getElementById('go').addEventListener('click',function(){
-  var c=n('calls'),mi=Math.min(100,n('miss')),cl=Math.min(100,n('close')),v=n('val');
-  var missedWeek=c*mi/100, lostWeek=missedWeek*cl/100*v, lostMonth=lostWeek*52/12, lostYear=lostWeek*52;
-  last={calls:c,miss:mi,close:cl,value:v,lost_month:Math.round(lostMonth),lost_year:Math.round(lostYear)};
-  document.getElementById('hrs').textContent='$'+fmt(lostMonth)+' a month';
-  document.getElementById('mhrs').textContent=fmt(missedWeek*52/12)+' calls';
-  document.getElementById('cost').textContent='$'+fmt(lostYear);
-  document.getElementById('tip').textContent='Even catching just a third of those calls would be worth about $'+fmt(lostYear/3)+' a year at your numbers. The simplest first step is making sure every caller gets a real answer and you get their details.';
-  document.getElementById('result').style.display='block';
-  document.getElementById('lead').style.display='block';
-  document.getElementById('result').scrollIntoView({behavior:'smooth'});
-});
-document.getElementById('f').addEventListener('submit',function(e){
-  e.preventDefault();
-  var f=e.target,msg=document.getElementById('msg');
-  if(f._honey&&f._honey.value)return;
-  msg.textContent='Sending...';
-  var body={name:f.name.value,email:f.email.value,company:f.company.value,
-    _subject:'Website inquiry from '+f.name.value+' (Missed-Call Calculator)',_autoresponse:AUTO,
-    message:'Missed-call calculator: '+last.calls+' new calls/week, '+last.miss+'% missed, '+last.close+'% close rate, $'+last.value+' per customer = about $'+last.lost_month+'/month, $'+last.lost_year+'/year. Source: free Missed-Call Calculator.'};
-  fetch('https://formsubmit.co/ajax/info@thebeyondit.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body)})
-  .then(function(r){return r.json()}).then(function(){msg.textContent='Thanks! We will reply from info@thebeyondit.com within one business day.';f.reset()})
-  .catch(function(){msg.textContent='Something went wrong. Please email info@thebeyondit.com.'});
-});
-})();
-</script>
-</body>
-</html>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>What do missed calls cost you? | Beyond IT &amp; Logistics Solutions</title><meta name="description" content="How much business walks away when nobody answers the phone? Free tap-only calculator from Beyond IT, Conroe, Texas."><meta property="og:title" content="What do missed calls cost you?"><meta property="og:description" content="How much business walks away when nobody answers the phone? Free tap-only calculator from Beyond IT, Conroe, Texas."><meta property="og:image" content="https://thebeyondit.com/share-card.png"><style>*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:#0f294c;color:#fff}
+header{background:#0a1d38;padding:12px 16px}header a{color:#4ade80;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.03em}
+.w{max-width:640px;margin:0 auto;padding:18px 16px 40px}h1{font-size:28px;line-height:1.15;margin:6px 0}p.s{color:#c8d6e8;margin:0 0 16px;font-size:16px}
+.card{background:#183a66;border-radius:16px;padding:16px;margin:12px 0}.q{font-weight:700;font-size:17px;margin-bottom:10px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+button.c,a.btn{font:inherit;border:2px solid #2a5a94;background:#0f294c;color:#fff;border-radius:12px;padding:12px 16px;min-height:48px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button.c.on{background:#16a34a;border-color:#16a34a;font-weight:700}
+button.c.go{width:100%;background:#16a34a;border-color:#16a34a;font-weight:700;font-size:18px;margin-top:8px}
+.big{font-size:38px;font-weight:800;color:#4ade80;margin:4px 0}.cta a.btn{width:100%;margin:6px 0;background:#16a34a;border-color:#16a34a;font-weight:700}
+.cta a.alt{background:#0f294c;border-color:#4ade80}.note{color:#9db4d2;font-size:13px;margin-top:10px}ul{padding-left:20px;margin:8px 0}li{margin:6px 0}.hide{display:none}
+details summary{cursor:pointer;font-weight:700;padding:6px 0}input{width:100%;padding:12px;border-radius:10px;border:1px solid #2a5a94;background:#0f294c;color:#fff;font-size:16px;margin:6px 0}
+footer{text-align:center;color:#9db4d2;font-size:13px;padding:10px 16px 30px}footer a{color:#9db4d2}</style></head><body><header><a href="https://thebeyondit.com/">BEYOND IT &amp; LOGISTICS SOLUTIONS</a> &nbsp;·&nbsp; <a href="/free-tools.html" style="font-weight:400">All free tools</a></header><div class="w"><h1>What do missed calls cost you?</h1><p class="s">Tap one answer in each box. No typing, no sign-up.</p><div class="card"><div class="q">Calls your business gets per week</div><div class="row"><button class="c" data-g="c" data-v="10" onclick="pick('c',this)">About 10</button><button class="c" data-g="c" data-v="25" onclick="pick('c',this)">About 25</button><button class="c" data-g="c" data-v="50" onclick="pick('c',this)">About 50</button><button class="c" data-g="c" data-v="100" onclick="pick('c',this)">About 100</button><button class="c" data-g="c" data-v="200" onclick="pick('c',this)">200+</button></div></div><div class="card"><div class="q">How many go unanswered?</div><div class="row"><button class="c" data-g="x" data-v="0.1" onclick="pick('x',this)">1 in 10</button><button class="c" data-g="x" data-v="0.25" onclick="pick('x',this)">1 in 4</button><button class="c" data-g="x" data-v="0.4" onclick="pick('x',this)">4 in 10</button><button class="c" data-g="x" data-v="0.6" onclick="pick('x',this)">Over half</button></div></div><div class="card"><div class="q">Typical value of one new customer</div><div class="row"><button class="c" data-g="v" data-v="100" onclick="pick('v',this)">$100</button><button class="c" data-g="v" data-v="250" onclick="pick('v',this)">$250</button><button class="c" data-g="v" data-v="500" onclick="pick('v',this)">$500</button><button class="c" data-g="v" data-v="1000" onclick="pick('v',this)">$1,000</button><button class="c" data-g="v" data-v="2500" onclick="pick('v',this)">$2,500+</button></div></div><div class="card"><div class="q">Of missed callers, how many would have become customers?</div><div class="row"><button class="c" data-g="k" data-v="0.2" onclick="pick('k',this)">1 in 5</button><button class="c" data-g="k" data-v="0.4" onclick="pick('k',this)">4 in 10</button><button class="c" data-g="k" data-v="0.6" onclick="pick('k',this)">6 in 10</button></div></div><button class="c go" onclick="calc()">Show my number</button><div id="res" class="card hide"></div><div class="card cta"><div class="q">Want help with this? Free 30-minute call, no obligation.</div>
+<a class="btn" id="mail" href="mailto:info@thebeyondit.com?subject=Free%20consultation">Email us</a>
+<a class="btn alt" href="tel:+19362779664">Call (936) 277-9664</a><a class="btn alt" href="sms:+19362779664">Text us</a>
+<a class="btn alt" href="https://wa.me/?text=Free%20tools%20for%20small%20business%20owners%20from%20Beyond%20IT%20%26%20Logistics%20Solutions%20%28Conroe%2C%20TX%29%3A%20https%3A//thebeyondit.com/free-tools.html">Share this tool on WhatsApp</a></div>
+<div class="card"><details><summary>Prefer we contact you? Leave your details (optional)</summary>
+<form id="f"><input name="name" placeholder="Your name"><input name="email" type="email" placeholder="Email" required><input name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<button class="c go" type="submit">Send to Beyond IT</button><div id="msg" class="note"></div></form></details></div></div><footer>Beyond IT &amp; Logistics Solutions LLC · Conroe, Texas · <a href="mailto:info@thebeyondit.com">info@thebeyondit.com</a> · <a href="/privacy-policy">Privacy</a></footer><script>var TOOL="What do missed calls cost you?",LAST='';
+function mail(sub,body){LAST=body;document.getElementById('mail').href='mailto:info@thebeyondit.com?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body)}
+function pick(g,b){document.querySelectorAll('[data-g="'+g+'"]').forEach(x=>x.classList.remove('on'));b.classList.add('on')}
+function gv(n){var b=document.querySelector('[data-g="'+n+'"].on');return b?parseFloat(b.dataset.v):null}
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var f=e.target,m=document.getElementById('msg');if(f._honey.value)return;m.textContent='Sending...';
+fetch('https://formsubmit.co/ajax/info@thebeyondit.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({name:f.name.value,email:f.email.value,_subject:'Website inquiry from '+(f.name.value||'visitor')+' ('+TOOL+')',message:'Source: '+TOOL+'. '+(LAST||'No result generated.')})})
+.then(r=>r.json()).then(()=>{m.textContent='Thanks! We will reply within one business day.';f.reset()}).catch(()=>{m.textContent='Something went wrong. Please email info@thebeyondit.com.'})});
+function calc(){var c=gv('c'),m=gv('x'),v=gv('v'),k=gv('k'),r=document.getElementById('res');r.classList.remove('hide');
+if([c,m,v,k].some(z=>z===null)){r.innerHTML='<div class="q">Tap one answer in every box above, then try again.</div>';return}
+var mo=Math.round(c*52/12*m*k*v/10)*10,f=n=>'$'+n.toLocaleString('en-US');
+r.innerHTML='<div class="q">Estimated lost revenue</div><div class="big">'+f(mo)+' / month</div><div>About '+f(mo*12)+' per year, based on your taps.</div><div class="note">An estimate from your choices, not a guarantee. A missed-call text-back and an AI phone assistant can catch many of these calls.</div>';
+mail('Missed calls estimate '+f(mo)+'/month','I tapped: '+c+' calls/week, '+Math.round(m*100)+'% missed, '+f(v)+' per customer. Estimated loss '+f(mo)+'/month. Please call me about a fix.')}</script></body></html>
