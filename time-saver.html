@@ -81,7 +81,7 @@ footer{text-align:center;color:#64748b;font-size:13px;padding:10px 16px 30px}
 <footer>Beyond IT &amp; Logistics Solutions LLC · Conroe, Texas · info@thebeyondit.com · <a href="https://thebeyondit.com/privacy-policy">Privacy</a></footer>
 <script>
 (function(){
-var last={};
+var last={};var AUTO="Thanks for trying the Time-Saver Calculator! Jawad at Beyond IT & Logistics Solutions (Conroe, TX) will look at your task and reply within one business day with an honest answer on whether it can be automated and what it would take. No obligation. Meanwhile, here are two quick things: 1) see our work at https://thebeyondit.com/case-studies  2) try our other free tool, the Missed-Call Cost Calculator: https://thebeyondit.com/missed-calls.html . Questions? Reply to info@thebeyondit.com. Beyond IT & Logistics Solutions LLC, Conroe, Texas. If you would rather not hear from us, just reply STOP.";
 function n(id){return Math.max(0,parseFloat(document.getElementById(id).value)||0)}
 function fmt(x){return Math.round(x).toLocaleString('en-US')}
 document.getElementById('go').addEventListener('click',function(){
@@ -103,7 +103,7 @@ document.getElementById('f').addEventListener('submit',function(e){
   if(f._honey&&f._honey.value)return;
   msg.textContent='Sending...';
   var body={name:f.name.value,email:f.email.value,company:f.company.value,
-    _subject:'Website inquiry from '+f.name.value+' (Time-Saver Calculator)',
+    _subject:'Website inquiry from '+f.name.value+' (Time-Saver Calculator)',_autoresponse:AUTO,
     message:'Task: '+(last.task||'(not given)')+' | '+last.times+' times/week x '+last.mins+' min x '+last.people+' people at $'+last.rate+'/hr = '+last.hours_year+' hours/year, about $'+last.value_year+'/year. Source: free Time-Saver Calculator.'};
   fetch('https://formsubmit.co/ajax/info@thebeyondit.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify(body)})
   .then(function(r){return r.json()}).then(function(){msg.textContent='Thanks! We will reply from info@thebeyondit.com within one business day.';f.reset()})
