@@ -1,5 +1,5 @@
 WEBSITE CONTENT (generated from thebeyondit.com at publish time)
-Generated: 2026-12-05T06:39:49.402Z
+Generated: 2026-12-05T06:40:15.837Z
 
 --- PAGE: /about.html | About Beyond IT & Logistics Solutions | Texas IT Consulting & AI Experts
 Former Data Engineer with 11+ years of experience in enterprise software and AI solutions.
@@ -256,11 +256,6 @@ Predictive Analytics
 Use machine learning to anticipate demand, prevent churn, and make smarter decisions. Turn your data into actionable insights.
 AI Integrations
 Connect AI with your existing tools for seamless workflows. We integrate with your current systems to enhance capabilities without disruption.
-How AI Transforms Businesses
-E-commerce Recommendation Engine
-We built a custom AI recommendation system for an online retailer that increased average order value by 28% and improved customer retention.
-28% Higher Average Order Value
-15% Improved Customer Retention
 Ready to Leverage AI?
 Let's discuss how our AI & automation solutions can transform your business operations.
 
