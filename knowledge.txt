@@ -1,5 +1,5 @@
 WEBSITE CONTENT (generated from thebeyondit.com at publish time)
-Generated: 2026-12-05T06:38:58.498Z
+Generated: 2026-12-05T06:39:49.402Z
 
 --- PAGE: /about.html | About Beyond IT & Logistics Solutions | Texas IT Consulting & AI Experts
 Former Data Engineer with 11+ years of experience in enterprise software and AI solutions.
@@ -53,8 +53,7 @@ From chatbots to predictive analytics — automate smarter, faster.
 Digital Consulting
 Expert guidance for product strategy, tech stack, and system design.
 Client Success: Cloud Data Modernization for Healthcare
-A leading healthcare network, Interwell Health, was facing challenges with siloed on-premise data that slowed down analytics and decision-making. Beyond IT & Logistics Solutions partnered with them to seamlessly migrate their data infrastructure to the Databricks Medallion Architecture on the cloud.
-30% Faster Data Query Speeds
+A healthcare company was facing challenges with siloed on-premise data that slowed down analytics and decision-making. Beyond IT & Logistics Solutions partnered with them to seamlessly migrate their data infrastructure to the Databricks Medallion Architecture on the cloud.
 Improved Data Reliability and Governance
 See More Case Studies
 Ready to discuss your idea?
@@ -161,7 +160,6 @@ How Beyond IT & Logistics Solutions conducted full-scale process reengineering a
 Case Studies | Success Stories | Cloud Data Modernization & AI | Beyond IT & Logistics Solutions
 Client Success Stories
 Discover how we've helped businesses transform their operations and achieve remarkable results.
-A healthcare company was facing challenges with siloed on-premise data that slowed down analytics and decision-making. Beyond IT & Logistics Solutions partnered with them to seamlessly migrate their data infrastructure to the Databricks Medallion Architecture on the cloud.
 Accelerated Analytics for Care Management
 A global leader in lighting and building management solutions needed expert cloud database administration for their Microsoft Azure environment. Our founder provided hands-on Cloud DBA support, focusing on cost control, uptime optimization, and security compliance.
 25% Reduction in Cloud Resource Costs
