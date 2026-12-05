@@ -1,5 +1,5 @@
 WEBSITE CONTENT (generated from thebeyondit.com at publish time)
-Generated: 2026-12-05T06:41:02.154Z
+Generated: 2026-12-05T06:41:36.972Z
 
 --- PAGE: /about.html | About Beyond IT & Logistics Solutions | Texas IT Consulting & AI Experts
 Former Data Engineer with 11+ years of experience in enterprise software and AI solutions.
@@ -435,14 +435,7 @@ Beyond IT & Logistics Solutions | AI Automation & Custom IT Services in Texas
 AI Solutions for HVAC & Plumbing Services
 Stop Missing Calls During Peak Season
 24/7 lead capture, automated scheduling, and emergency inquiry handling designed specifically for HVAC, plumbing, and electrical contractors.
-Get Your Free ROI Analysis See Real Results
-Real HVAC Company Results:
-+12
-Jobs Captured/Month
-+$6,000
-Monthly Revenue
-2-3 Mos
-Payback Period
+Get Your Free ROI Analysis
 How Many Calls Go to Voicemail During Peak Season?
 Every missed call is lost revenue. Here's what's costing your business:
 15-30% Missed Calls
@@ -473,23 +466,6 @@ Manage high-volume inquiry periods automatically
 Priority routing for emergency vs routine calls
 Waitlist management for busy periods
 Seasonal pricing and service adjustments
-Real HVAC Company Case Study
-How a Mid-Size HVAC Company Captured +$6,000 Monthly Revenue
-The Challenge:
-✗ 15 missed calls per week during summer peak season
-✗ After-hours emergency calls going to voicemail
-✗ Front desk overwhelmed with routine inquiries
-✗ Double bookings creating customer frustration
-The Solution:
-24/7 AI agent capturing emergency service requests
-Automated scheduling integrated with ServiceTitan
-Pre-qualification of service requests by urgency
-FAQ automation freeing front desk for complex calls
-+12 Jobs
-Additional Jobs/Month
-Monthly Revenue Increase
-"We went from missing 15 calls a week to capturing every single lead, even at 2 AM. The AI agent pays for itself every month."
-— Owner, Mid-Size HVAC Company
 Simple, Transparent Pricing
 Investment that pays for itself in 2-3 months
 Essential AI for HVAC
@@ -512,7 +488,7 @@ Sentiment analysis for dissatisfied customers
 Implementation: 4-6 weeks
 Monthly Support: $300-$500/mo
 Payment terms: 50% deposit | 50% on completion | 10% discount for annual prepayment
-Calculate Your ROI
+Example: What Missed Calls Can Cost (Illustrative Numbers)
 See how quickly AI agents pay for themselves in your business
 Typical HVAC Company Scenario
 Based on real client data
@@ -534,7 +510,7 @@ Common Questions
 How long does implementation take?
 Most HVAC and plumbing companies are live in 2-4 weeks depending on complexity. We handle all the technical work, you just provide your current processes and service information.
 Does it integrate with ServiceTitan/Jobber/Housecall Pro?
-Yes! We integrate with all major field service management platforms. The AI agent syncs directly with your existing booking system to prevent double bookings and keep everything in one place.
+We connect the AI agent to the booking and scheduling tools you already use, where they offer an integration or an open API. We confirm what is possible with your specific system on the free call, before you spend anything. Everything in one place.
 What if customers prefer talking to a real person?
 The AI agent handles routine inquiries (pricing, hours, service areas) but intelligently escalates complex questions or upset customers to your team. Most customers appreciate instant responses 24/7.
 Can it handle emergency vs routine calls?
@@ -542,9 +518,3 @@ Absolutely. The AI is trained to detect urgency signals (burst pipe, no heat, no
 Ready to Stop Missing Calls and Start Capturing Revenue?
 Schedule a free consultation to see exactly how AI agents will impact your bottom line
 Get Your Free ROI Analysis Contact Us
-Trusted by 15+ service providers
-70%
-Time Saved
-Payback
-24/7
-Availability
