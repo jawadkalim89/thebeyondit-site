@@ -1,5 +1,5 @@
 WEBSITE CONTENT (generated from thebeyondit.com at publish time)
-Generated: 2026-12-05T06:40:15.837Z
+Generated: 2026-12-05T06:41:02.154Z
 
 --- PAGE: /about.html | About Beyond IT & Logistics Solutions | Texas IT Consulting & AI Experts
 Former Data Engineer with 11+ years of experience in enterprise software and AI solutions.
@@ -280,17 +280,13 @@ Full custom development, multi-bot ecosystems, enterprise integrations
 Botpress AI implementation is a complete service where we design, build, and deploy custom AI agents powered by Botpress to automate your customer engagement, lead capture, and support processes. We handle everything from discovery to deployment and post-launch optimization.
 Our Botpress AI implementation starts at $5,000-$8,000 for Essential AI (basic chatbot and lead capture), $12,000-$15,000 for Advanced AI (multi-channel with complex workflows), and $25,000+ for Enterprise AI (custom development and enterprise integrations). Most small businesses see a 2-6 month payback period.
 Essential AI implementations take approximately 2 weeks, Advanced AI takes 4-6 weeks, and Enterprise AI takes 8+ weeks. This includes discovery, development, testing, deployment, and training. We provide 30-day post-launch support with all packages.
-Our clients typically see a 70% reduction in customer inquiry handling time, 50-70% reduction in support labor costs, and 12+ additional qualified leads per month. For service businesses, this translates to 8-15 additional jobs per month with a 2-3 month payback period.
+Results depend on the business, so we do not quote numbers we cannot back up. What we do is look at how many calls, questions and bookings your staff handle today, set a clear target for the first 30 days, and measure it after launch. Ask us on the free call and we will tell you honestly whether it is worth it for you.
 Yes! All packages include 30-day post-launch support. We also offer optional monthly support packages starting at $120-$200/month for Essential AI, $300-$500/month for Advanced AI, and $500-$800+/month for Enterprise AI.
 We specialize in local service providers (HVAC, plumbing, electrical, contracting) and e-commerce brands. Our AI agents are designed specifically for small business models, budgets, and technical capabilities.
 Botpress AI Agents | 24/7 Customer Engagement Automation for small businesses | Beyond IT & Logistics Solutions
 AI Customer Engagement That Works for Your Business
 Purpose-built Botpress implementations for local service providers and eCommerce brands. 24/7 customer support, lead capture, and process automation that deliver measurable ROI.
 Schedule Your Free AI Consultation View Pricing
-70%
-Reduction in customer inquiry handling time
-2-6 Months
-Typical payback period
 The AI Implementation Gap
 Despite strong market awareness, small businesses face significant barriers to AI adoption
 Awareness-Action Gap
@@ -308,23 +304,21 @@ Reduce support costs, improve satisfaction
 Problem:
 Customers contact businesses outside business hours; support inquiries consume significant staff time
 Solution:
-AI agent handles 70% of routine inquiries, escalates complex issues to humans
-Expected ROI:
-50-70% reduction in support labor costs
+AI agent answers routine questions and escalates complex issues to a person
+What we measure:
+Calls and questions handled without staff, measured after launch
 Target Segments:
 Local service providers, eCommerce, healthcare
 Lead Capture & Qualification
 Never miss another opportunity
 Businesses miss calls and inquiries due to limited availability; unqualified leads consume sales time
 24/7 lead capture and qualification; pre-scoring prospects for sales team
-12+ additional qualified leads/month
-Real Example:
-HVAC company improved from 15 missed calls to +12 jobs captured monthly (+$6,000 monthly revenue)
+Leads captured and qualified after hours, counted after launch
 Process Automation & Workflow Optimization
 Free up staff time on routine tasks
 Repetitive workflows (booking, scheduling, form completion) consume manual effort
 AI-powered automation of customer workflows, booking systems, and routine inquiries
-10+ hours weekly staff time freed
+Staff hours spent on repeat tasks, before and after
 Service-based businesses, eCommerce, healthcare
 Choose Your Implementation Path
 Transparent pricing for every business size. Value-based pricing anchored to documented ROI.
@@ -402,7 +396,7 @@ Local Service Providers E-Commerce Brands
 HVAC, Plumbing, Electrical & Contracting Services
 Capture every lead, automate scheduling, reduce overhead
 Pain Points:
-• High call volume with 15-30% missed calls
+• High call volume with calls going unanswered
 • Lost revenue from after-hours inquiries
 • Manual scheduling creating conflicts
 • 10-20 hours weekly on administrative work
@@ -411,7 +405,7 @@ Our Solutions:
 • Automated scheduling and booking integration
 • Seasonal demand spike management
 • Pre-qualification of service requests
-+8-15 jobs/month for mid-size companies | Payback: 2-3 months
+Missed calls recovered and appointments booked, tracked from day one
 Why Beyond IT Wins
 Seven competitive advantages that set us apart from other agencies and DIY platforms
 Deep JavaScript & Technical Expertise
@@ -549,6 +543,7 @@ Ready to Stop Missing Calls and Start Capturing Revenue?
 Schedule a free consultation to see exactly how AI agents will impact your bottom line
 Get Your Free ROI Analysis Contact Us
 Trusted by 15+ service providers
+70%
 Time Saved
 Payback
 24/7
