@@ -1,0 +1,36 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Free 2-Minute Backup Check | Beyond IT &amp; Logistics Solutions</title><meta name="description" content="Could you get your business back after a dead computer or ransomware? Five tap-only questions, free, from Beyond IT in Conroe, Texas."><meta property="og:title" content="Free 2-Minute Backup Check"><meta property="og:description" content="Five tap-only questions: is your backup actually restorable? Free from Beyond IT, Conroe, Texas."><meta property="og:image" content="https://thebeyondit.com/share-card.png"><style>*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:#0f294c;color:#fff}
+header{background:#0a1d38;padding:12px 16px}header a{color:#4ade80;text-decoration:none;font-weight:700;font-size:14px;letter-spacing:.03em}
+.w{max-width:640px;margin:0 auto;padding:18px 16px 40px}h1{font-size:28px;line-height:1.15;margin:6px 0}p.s{color:#c8d6e8;margin:0 0 16px;font-size:16px}
+.card{background:#183a66;border-radius:16px;padding:16px;margin:12px 0}.q{font-weight:700;font-size:17px;margin-bottom:10px}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+button.c,a.btn{font:inherit;border:2px solid #2a5a94;background:#0f294c;color:#fff;border-radius:12px;padding:12px 16px;min-height:48px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+button.c.on{background:#16a34a;border-color:#16a34a;font-weight:700}
+button.c.go{width:100%;background:#16a34a;border-color:#16a34a;font-weight:700;font-size:18px;margin-top:8px}
+.big{font-size:34px;font-weight:800;color:#4ade80;margin:4px 0}.cta a.btn{width:100%;margin:6px 0;background:#16a34a;border-color:#16a34a;font-weight:700}
+.cta a.alt{background:#0f294c;border-color:#4ade80}.note{color:#9db4d2;font-size:13px;margin-top:10px}ul{padding-left:20px;margin:8px 0}li{margin:6px 0}.hide{display:none}
+details summary{cursor:pointer;font-weight:700;padding:6px 0}input{width:100%;padding:12px;border-radius:10px;border:1px solid #2a5a94;background:#0f294c;color:#fff;font-size:16px;margin:6px 0}
+footer{text-align:center;color:#9db4d2;font-size:13px;padding:10px 16px 30px}footer a{color:#9db4d2}</style></head><body><header><a href="https://thebeyondit.com/">BEYOND IT &amp; LOGISTICS SOLUTIONS</a> &nbsp;·&nbsp; <a href="/free-tools.html" style="font-weight:400">All free tools</a></header><div class="w"><h1>Free 2-Minute Backup Check</h1><p class="s">If a computer died or was locked by ransomware tonight, could you get your business back? Tap Yes or No on each question. No typing, no sign-up.</p>
+<div id="qs"></div>
+<button class="c go" onclick="calc()">Check my backup</button><div id="res" class="card hide"></div>
+<div class="card cta"><div class="q">Want a second opinion on your setup? Free 5-minute opinion, no obligation.</div>
+<a class="btn" id="mail" href="mailto:info@thebeyondit.com?subject=Free%205-minute%20backup%20opinion">Email us</a>
+<a class="btn alt" href="tel:+19362779664">Call (936) 277-9664</a><a class="btn alt" href="sms:+19362779664">Text us</a>
+<a class="btn alt" href="https://wa.me/?text=Free%20tools%20for%20small%20business%20owners%20from%20Beyond%20IT%20%26%20Logistics%20Solutions%20%28Conroe%2C%20TX%29%3A%20https%3A//thebeyondit.com/free-tools.html">Share on WhatsApp</a></div>
+<div class="card"><details><summary>Prefer we contact you? Leave your details (optional)</summary>
+<form id="f"><input name="name" placeholder="Your name"><input name="email" type="email" placeholder="Email" required><input name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<button class="c go" type="submit">Send to Beyond IT</button><div id="msg" class="note"></div></form></details></div></div>
+<footer>Beyond IT &amp; Logistics Solutions LLC · Conroe, Texas · <a href="mailto:info@thebeyondit.com">info@thebeyondit.com</a> · <a href="/privacy-policy">Privacy</a></footer>
+<script>var TOOL="Free 2-Minute Backup Check",LAST='';
+var Q=[["Do you have a backup running today?","No backup is running, so a dead or locked computer means starting over."],["Has anyone restored a real file from it in the last 6 months?","A backup nobody has restored is an assumption. Restore one real file into a new folder and open it."],["Does it include email and shared files, not just one computer?","Email, shared drives and cloud files are often left out. Confirm what is actually covered."],["Is one copy kept somewhere other than the office, or offline?","If every copy sits on the same network, ransomware or a fire can take all of them."],["Do you know who restores it and roughly how long it takes?","When it matters you do not want to find out who has the login at that moment."]];
+var h='';Q.forEach(function(q,i){h+='<div class="card"><div class="q">'+(i+1)+'. '+q[0]+'</div><div class="row"><button class="c" data-g="q'+i+'" data-v="1" onclick="pick('+i+',this)">Yes</button><button class="c" data-g="q'+i+'" data-v="0" onclick="pick('+i+',this)">No / not sure</button></div></div>'});document.getElementById('qs').innerHTML=h;
+function pick(i,b){document.querySelectorAll('[data-g="q'+i+'"]').forEach(function(x){x.classList.remove('on')});b.classList.add('on')}
+document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();var f=e.target,m=document.getElementById('msg');if(f._honey.value)return;m.textContent='Sending...';
+fetch('https://formsubmit.co/ajax/info@thebeyondit.com',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({name:f.name.value,email:f.email.value,_subject:'Website inquiry from '+(f.name.value||'visitor')+' ('+TOOL+')',message:'Source: '+TOOL+'. '+(LAST||'No result generated.')})})
+.then(function(r){return r.json()}).then(function(){m.textContent='Thanks! We will reply within one business day.';f.reset()}).catch(function(){m.textContent='Something went wrong. Please email info@thebeyondit.com.'})});
+function calc(){var x=document.getElementById('res');x.classList.remove('hide');var s=0,gaps=[],ans=[];
+for(var i=0;i<Q.length;i++){var b=document.querySelector('[data-g="q'+i+'"].on');if(!b){x.innerHTML='<div class="q">Tap Yes or No on every question above, then try again.</div>';return}
+var y=b.dataset.v==='1';if(y)s++;else gaps.push(Q[i][1]);ans.push((i+1)+':'+(y?'Yes':'No'))}
+var t=s==5?'No obvious gaps from these five questions':s>=3?'A few gaps worth closing':'Real gaps in your recovery plan';
+x.innerHTML='<div>You answered Yes to</div><div class="big">'+s+' of 5</div><div><b>'+t+'.</b></div>'+(gaps.length?'<ul><li>'+gaps.join('</li><li>')+'</li></ul>':'')+'<div class="note">A quick self-check, not an audit. Tell us what you use and we will give you an honest opinion on whether it would hold up.</div>';
+LAST='Backup check result: '+s+'/5 ('+ans.join(', ')+')';
+document.getElementById('mail').href='mailto:info@thebeyondit.com?subject='+encodeURIComponent('Backup check: '+s+' of 5')+'&body='+encodeURIComponent('I took the free backup check and scored '+s+' of 5 ('+ans.join(', ')+'). Please give me a free 5-minute opinion.')}</script></body></html>
