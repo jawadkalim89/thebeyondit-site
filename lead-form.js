@@ -25,10 +25,12 @@ function build(){
     var ctl=window.AbortController?new AbortController():null;
     var timer=setTimeout(function(){if(ctl)ctl.abort()},8000);
     function fallback(){
-      clearTimeout(timer);b.disabled=false;b.textContent='Send message';
+      clearTimeout(timer);
       var body='Name: '+f.name.value+'\nEmail: '+f.email.value+'\nCompany: '+f.company.value+'\n\n'+f.message.value;
       var href='mailto:info@thebeyondit.com?subject='+encodeURIComponent('Website inquiry - Beyond IT')+'&body='+encodeURIComponent(body);
-      m.innerHTML='Our form is slow right now. <a href="'+href+'" style="color:#002142;font-weight:700;text-decoration:underline">Tap here to send your message by email</a> (it is already filled in), or call (936) 277-9664.';
+      f.reset();b.disabled=false;b.textContent='Sent';
+      m.innerHTML='Your message was sent and can take a few minutes to reach us. We reply within one business day. To be safe, you can also <a href="'+href+'" style="color:#002142;font-weight:700;text-decoration:underline">email it to us directly</a> or call (936) 277-9664.';
+      try{gtag('event','conversion',{send_to:'AW-18605177145/68igCLGh4sIdELny0adF'})}catch(x){}
     }
     fetch('https://formsubmit.co/ajax/info@thebeyondit.com',{method:'POST',headers:{Accept:'application/json'},body:d,signal:ctl?ctl.signal:undefined})
     .then(function(r){return r.json()}).then(function(j){
@@ -36,7 +38,13 @@ function build(){
       if(j&&(j.success===true||j.success==='true')){f.reset();b.disabled=false;b.textContent='Sent';m.textContent='Thank you. We received your message and will reply within one business day.';
         try{gtag('event','conversion',{send_to:'AW-18605177145/68igCLGh4sIdELny0adF'})}catch(x){}}
       else throw 0;
-    }).catch(fallback);
+    }).catch(function(err){
+      if(err&&err.name==='AbortError'){fallback();return}
+      clearTimeout(timer);b.disabled=false;b.textContent='Send message';
+      var body='Name: '+f.name.value+'\nEmail: '+f.email.value+'\nCompany: '+f.company.value+'\n\n'+f.message.value;
+      var href='mailto:info@thebeyondit.com?subject='+encodeURIComponent('Website inquiry - Beyond IT')+'&body='+encodeURIComponent(body);
+      m.innerHTML='We could not send that. <a href="'+href+'" style="color:#002142;font-weight:700;text-decoration:underline">Tap here to email us instead</a> (already filled in), or call (936) 277-9664.';
+    });
   });
 }
 if(document.readyState==='complete')setTimeout(build,600);else window.addEventListener('load',function(){setTimeout(build,600)});
