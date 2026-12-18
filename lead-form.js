@@ -22,12 +22,21 @@ function build(){
     e.preventDefault();var f=e.target,b=f.querySelector('button'),m=document.getElementById('lead-msg');
     b.disabled=true;b.textContent='Sending...';
     var d=new FormData(f);d.append('_subject','New website inquiry - Beyond IT & Logistics Solutions');d.append('_template','table');d.append('_captcha','false');
-    fetch('https://formsubmit.co/ajax/info@thebeyondit.com',{method:'POST',headers:{Accept:'application/json'},body:d})
+    var ctl=window.AbortController?new AbortController():null;
+    var timer=setTimeout(function(){if(ctl)ctl.abort()},8000);
+    function fallback(){
+      clearTimeout(timer);b.disabled=false;b.textContent='Send message';
+      var body='Name: '+f.name.value+'\nEmail: '+f.email.value+'\nCompany: '+f.company.value+'\n\n'+f.message.value;
+      var href='mailto:info@thebeyondit.com?subject='+encodeURIComponent('Website inquiry - Beyond IT')+'&body='+encodeURIComponent(body);
+      m.innerHTML='Our form is slow right now. <a href="'+href+'" style="color:#002142;font-weight:700;text-decoration:underline">Tap here to send your message by email</a> (it is already filled in), or call (936) 277-9664.';
+    }
+    fetch('https://formsubmit.co/ajax/info@thebeyondit.com',{method:'POST',headers:{Accept:'application/json'},body:d,signal:ctl?ctl.signal:undefined})
     .then(function(r){return r.json()}).then(function(j){
-      if(j&&(j.success===true||j.success==='true')){f.reset();b.textContent='Sent';m.textContent='Thank you. We received your message and will reply within one business day.';
+      clearTimeout(timer);
+      if(j&&(j.success===true||j.success==='true')){f.reset();b.disabled=false;b.textContent='Sent';m.textContent='Thank you. We received your message and will reply within one business day.';
         try{gtag('event','conversion',{send_to:'AW-18605177145/68igCLGh4sIdELny0adF'})}catch(x){}}
       else throw 0;
-    }).catch(function(){b.disabled=false;b.textContent='Send message';m.innerHTML='Something went wrong. Please email us at <a href="mailto:info@thebeyondit.com">info@thebeyondit.com</a>.'});
+    }).catch(fallback);
   });
 }
 if(document.readyState==='complete')setTimeout(build,600);else window.addEventListener('load',function(){setTimeout(build,600)});
